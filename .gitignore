@@ -1,0 +1,7 @@
+.venv/
+.build/
+release/
+__pycache__/
+*.pyc
+*.db*
+*.lock
